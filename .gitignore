@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Mac files
+.DS_Store
+__MACOSX/
+
+# Datasets and large model outputs
+data/
+datasets/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.ply
+
+# Experiment logs
+wandb/
+*.log
+
+# Environment and secrets
+.env
