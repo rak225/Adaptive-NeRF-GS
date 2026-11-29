@@ -1,0 +1,17 @@
+{
+  "experiment_name": "kitchen_12500",
+  "method_name": "nerfacto",
+  "checkpoint": "/pscratch/sd/r/rkapse/adaptive-nerf-gs/outputs/nerfacto_kitchen/kitchen_12500/nerfacto/kitchen_run/nerfstudio_models/step-000012499.ckpt",
+  "results": {
+    "psnr": 21.35447120666504,
+    "psnr_std": 1.8754054307937622,
+    "ssim": 0.47150710225105286,
+    "ssim_std": 0.163683220744133,
+    "lpips": 0.1531585156917572,
+    "lpips_std": 0.032722797244787216,
+    "num_rays_per_sec": 186618.421875,
+    "num_rays_per_sec_std": 3652.75,
+    "fps": 0.46069520711898804,
+    "fps_std": 0.009017354808747768
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "experiment_name": "garden_10000",
+  "method_name": "nerfacto",
+  "checkpoint": "/pscratch/sd/r/rkapse/adaptive-nerf-gs/outputs/nerfacto_10000/garden_10000/nerfacto/2026-11-01_060018/nerfstudio_models/step-000012499.ckpt",
+  "results": {
+    "psnr": 21.398399353027344,
+    "psnr_std": 1.2656091451644897,
+    "ssim": 0.5522269010543823,
+    "ssim_std": 0.039490871131420135,
+    "lpips": 0.3415388762950897,
+    "lpips_std": 0.027372241020202637,
+    "num_rays_per_sec": 157996.953125,
+    "num_rays_per_sec_std": 5555.42724609375,
+    "fps": 0.1450205147266388,
+    "fps_std": 0.005099154077470303
+  }
+}
