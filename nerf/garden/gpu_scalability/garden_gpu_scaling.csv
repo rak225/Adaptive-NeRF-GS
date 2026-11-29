@@ -1,0 +1,4 @@
+num_gpus,mean_iteration_ms,speedup,parallel_efficiency_percent
+1,110.637,1.0,100.0
+2,74.897,1.4772,73.86
+4,113.538,0.9744,24.36
