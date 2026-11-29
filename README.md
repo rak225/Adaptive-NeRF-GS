@@ -11,7 +11,7 @@ and their integration for improving 3D scene representation.
 |---|---|
 | Ruchi Kapse | NeRF training, evaluation, depth visualization, GPU scalability |
 | Srinidhi Ganeshan | 3D Gaussian Splatting baseline and experiments |
-| Nihal | NeRF-GS integration |
+| Nihal Shah | NeRF-GS integration |
 
 ## Repository Structure
 
