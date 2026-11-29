@@ -1,0 +1,17 @@
+{
+  "experiment_name": "room_12500",
+  "method_name": "nerfacto",
+  "checkpoint": "/pscratch/sd/r/rkapse/adaptive-nerf-gs/outputs/nerfacto_room/room_12500/nerfacto/room_training/nerfstudio_models/step-000012499.ckpt",
+  "results": {
+    "psnr": 21.937646865844727,
+    "psnr_std": 2.904672622680664,
+    "ssim": 0.6957753300666809,
+    "ssim_std": 0.08825176954269409,
+    "lpips": 0.24934934079647064,
+    "lpips_std": 0.07922796159982681,
+    "num_rays_per_sec": 186897.890625,
+    "num_rays_per_sec_std": 3969.07421875,
+    "fps": 0.46227413415908813,
+    "fps_std": 0.009817125275731087
+  }
+}
