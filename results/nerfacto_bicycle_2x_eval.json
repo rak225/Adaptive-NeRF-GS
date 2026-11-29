@@ -1,0 +1,17 @@
+{
+  "experiment_name": "bicycle_2x",
+  "method_name": "nerfacto",
+  "checkpoint": "/pscratch/sd/r/rkapse/adaptive-nerf-gs/outputs/nerfacto_bicycle_2x/bicycle_2x/nerfacto/bicycle_2x_finetune/nerfstudio_models/step-000014999.ckpt",
+  "results": {
+    "psnr": 17.9586124420166,
+    "psnr_std": 1.525889277458191,
+    "ssim": 0.38377615809440613,
+    "ssim_std": 0.06050601229071617,
+    "lpips": 0.6522032618522644,
+    "lpips_std": 0.02072051167488098,
+    "num_rays_per_sec": 158568.8125,
+    "num_rays_per_sec_std": 5794.9853515625,
+    "fps": 0.039026182144880295,
+    "fps_std": 0.0014262337936088443
+  }
+}
