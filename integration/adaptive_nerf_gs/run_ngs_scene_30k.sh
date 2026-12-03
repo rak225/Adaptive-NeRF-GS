@@ -1,7 +1,7 @@
 #!/bin/bash
 set -eo pipefail
 
-source ~/activate_ngs.sh
+source ~/Adaptive-NeRF-GS/integration/adaptive_nerf_gs/activate_ngs.sh
 
 SCENE="${1:?Specify dataset}"
 GPUS="${2:?Specify GPU count}"
