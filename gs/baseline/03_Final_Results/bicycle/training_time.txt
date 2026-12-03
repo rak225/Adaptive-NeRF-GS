@@ -1,0 +1,23 @@
+	Command being timed: "/pscratch/sd/s/srig8258/adaptive-nerf-gs/envs/gs310/bin/python -u train.py -s /pscratch/sd/s/srig8258/adaptive-nerf-gs/datasets/bicycle -m /pscratch/sd/s/srig8258/adaptive-nerf-gs/outputs/bicycle_30000_final -i images_4 --resolution 1 --eval --iterations 30000 --test_iterations 1000 7000 12500 30000 --save_iterations 1000 7000 12500 30000 --data_device cpu"
+	User time (seconds): 1635.82
+	System time (seconds): 94.53
+	Percent of CPU this job got: 88%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 32:41.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 20118360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2015
+	Minor (reclaiming a frame) page faults: 12094492
+	Voluntary context switches: 126416
+	Involuntary context switches: 483652
+	Swaps: 0
+	File system inputs: 2645628
+	File system outputs: 6176328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

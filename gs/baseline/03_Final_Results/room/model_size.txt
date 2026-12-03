@@ -1,0 +1,1 @@
+273M	/pscratch/sd/s/srig8258/adaptive-nerf-gs/outputs/room_30000_final/point_cloud/iteration_30000/point_cloud.ply

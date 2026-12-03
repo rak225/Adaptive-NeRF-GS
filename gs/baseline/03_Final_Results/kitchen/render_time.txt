@@ -1,0 +1,23 @@
+	Command being timed: "/pscratch/sd/s/srig8258/adaptive-nerf-gs/envs/gs310/bin/python -u render.py -m /pscratch/sd/s/srig8258/adaptive-nerf-gs/outputs/kitchen_30000_final --iteration 30000 --skip_train"
+	User time (seconds): 132.26
+	System time (seconds): 82.53
+	Percent of CPU this job got: 47%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:28.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4023720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 613
+	Minor (reclaiming a frame) page faults: 558335
+	Voluntary context switches: 20780
+	Involuntary context switches: 103598
+	Swaps: 0
+	File system inputs: 74148
+	File system outputs: 96168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

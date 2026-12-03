@@ -27,6 +27,7 @@ From the root of the repository, run:
 mkdir -p datasets
 wget -O datasets/360_v2.zip https://storage.googleapis.com/gresearch/refraw360/360_v2.zip
 unzip datasets/360_v2.zip -d datasets/
+```
 
 ## Repository Structure
 
@@ -73,8 +74,40 @@ See the individual scene READMEs for more details.
 
 ## Gaussian Splatting
 
-The `gs/baseline/` directory preserves baseline evaluation results
-and rendered images from the earlier project stage.
+The original 3D Gaussian Splatting baseline was trained
+on four Mip-NeRF 360 scenes using 30,000 iterations per scene
+on NVIDIA A100 GPUs.
+
+All experiments use quarter-resolution images and held-out
+test views, without NeRF assistance or external depth supervision.
+
+### Reconstruction Quality
+
+| Scene | PSNR ↑ | SSIM ↑ | LPIPS ↓ | Test Views |
+|---|---:|---:|---:|---:|
+| Garden | 27.4892 | 0.8682 | 0.1061 | 24 |
+| Bicycle | 25.2569 | 0.7657 | 0.2087 | 25 |
+| Kitchen | 32.0737 | 0.9481 | 0.0668 | 35 |
+| Room | 32.3866 | 0.9445 | 0.1115 | 39 |
+
+### Computational and Rendering Performance
+
+| Scene | Training Time | Peak Pipeline GPU Memory (GiB) | FPS |
+|---|---:|---:|---:|
+| Garden | 34m 03s | 8.94 | 98.61 |
+| Bicycle | 32m 41s | 10.72 | 73.37 |
+| Kitchen | 19m 15s | 3.97 | 195.77 |
+| Room | 16m 55s | 3.20 | 251.83 |
+
+All four scenes achieved real-time rendering throughput
+under the GPU rendering benchmark.
+
+See the [Gaussian Splatting README](gs/README.md) for
+experimental configurations, detailed performance metrics,
+model sizes, visual comparisons, and reproduction instructions.
+
+The consolidated experimental results are available in
+[summary.csv](gs/baseline/03_Final_Results/summary.csv).
 
 ## Integration
 

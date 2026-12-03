@@ -1,0 +1,13 @@
+{
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "iteration": 30000,
+    "test_views": 39,
+    "repeats": 5,
+    "total_frames": 195,
+    "elapsed_seconds": 0.7743321671150625,
+    "fps": 251.82991005851346,
+    "milliseconds_per_frame": 3.970934190333654,
+    "gaussian_count": 1152726,
+    "image_width": 779,
+    "image_height": 519
+}
