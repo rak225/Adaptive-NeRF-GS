@@ -1,0 +1,68 @@
+[
+  {
+    "split": "train",
+    "view": 0,
+    "visible_points": 49827,
+    "depth_q01_q50_q99": [
+      0.5975421071052551,
+      1.0085145235061646,
+      1.727691888809204
+    ],
+    "fraction_inside_nerf_bounds": 1.0
+  },
+  {
+    "split": "train",
+    "view": 135,
+    "visible_points": 55719,
+    "depth_q01_q50_q99": [
+      0.47217804193496704,
+      1.1519862413406372,
+      1.87339186668396
+    ],
+    "fraction_inside_nerf_bounds": 1.0
+  },
+  {
+    "split": "train",
+    "view": 271,
+    "visible_points": 39237,
+    "depth_q01_q50_q99": [
+      0.4033485949039459,
+      0.9207594394683838,
+      1.253897786140442
+    ],
+    "fraction_inside_nerf_bounds": 1.0
+  },
+  {
+    "split": "test",
+    "view": 0,
+    "visible_points": 48468,
+    "depth_q01_q50_q99": [
+      0.5938372015953064,
+      1.0190445184707642,
+      1.729671835899353
+    ],
+    "fraction_inside_nerf_bounds": 1.0
+  },
+  {
+    "split": "test",
+    "view": 19,
+    "visible_points": 42410,
+    "depth_q01_q50_q99": [
+      0.6205587983131409,
+      1.2027753591537476,
+      1.8786307573318481
+    ],
+    "fraction_inside_nerf_bounds": 1.0
+  },
+  {
+    "split": "test",
+    "view": 38,
+    "visible_points": 18304,
+    "depth_q01_q50_q99": [
+      0.7125250697135925,
+      0.8774206638336182,
+      1.0711729526519775
+    ],
+    "fraction_inside_nerf_bounds": 1.0
+  }
+]
