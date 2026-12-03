@@ -13,6 +13,21 @@ and their integration for improving 3D scene representation.
 | Srinidhi Ganeshan | 3D Gaussian Splatting baseline and experiments |
 | Nihal Shah | NeRF-GS integration |
 
+## Dataset Setup
+
+The experiments use the Mip-NeRF 360 dataset, which includes
+multi-view RGB images and precomputed COLMAP camera parameters
+and sparse 3D reconstructions.
+
+### Download and Extract
+
+From the root of the repository, run:
+
+```bash
+mkdir -p datasets
+wget -O datasets/360_v2.zip https://storage.googleapis.com/gresearch/refraw360/360_v2.zip
+unzip datasets/360_v2.zip -d datasets/
+
 ## Repository Structure
 
 - `nerf/` — NeRF experiments across four scenes
