@@ -1,0 +1,26 @@
+v2_bicycle_adaptive_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_bicycle_adaptive_30k_2gpu: end-to-end timing unavailable; no substitution from training time
+v2_bicycle_adaptive_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+v2_garden_adaptive_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_garden_adaptive_30k_2gpu: end-to-end timing unavailable; no substitution from training time
+v2_garden_adaptive_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+v2_garden_uniform_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_garden_uniform_30k_2gpu: not eligible for final comparisons
+v2_garden_uniform_30k_2gpu: nerf final LPIPS unavailable
+v2_garden_uniform_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+v2_kitchen_adaptive_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_kitchen_adaptive_30k_2gpu: end-to-end timing unavailable; no substitution from training time
+v2_kitchen_adaptive_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+v2_kitchen_uniform_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_kitchen_uniform_30k_2gpu: end-to-end timing unavailable; no substitution from training time
+v2_kitchen_uniform_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+v2_room_adaptive_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_room_adaptive_30k_2gpu: end-to-end timing unavailable; no substitution from training time
+v2_room_adaptive_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+v2_room_uniform_30k_1gpu: end-to-end timing unavailable; no substitution from training time
+v2_room_uniform_30k_2gpu: end-to-end timing unavailable; no substitution from training time
+v2_room_uniform_30k_4gpu: end-to-end timing unavailable; no substitution from training time
+MISSING/INCOMPLETE: bicycle/uniform/1 GPU
+MISSING/INCOMPLETE: bicycle/uniform/2 GPU
+MISSING/INCOMPLETE: bicycle/uniform/4 GPU
+MISSING/INCOMPLETE: garden/uniform/2 GPU

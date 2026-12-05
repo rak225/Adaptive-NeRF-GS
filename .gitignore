@@ -25,3 +25,6 @@ wandb/
 # Environment and secrets
 .env
 datasets/
+
+# plots and figures pdfs
+*.pdf

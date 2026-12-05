@@ -1,0 +1,13 @@
+Analysis of V2 experiments at 30,000 iterations
+
+Discovered 21 runs; 20 have final training rows and PSNR/SSIM for both models.
+Training time = final elapsed_s (synchronized critical-path steps, excluding evaluation/checkpoints and some bookkeeping).
+End-to-end time = Bash real time of training command, including initialization/evaluation/checkpoints; excludes queue wait and shell setup. Missing times remain blank.
+Scaling speedup = T(1 GPU)/T(p GPUs), separately for scene, mode and timing basis. Efficiency = speedup/p × 100.
+Adaptive versus uniform speedup = T_uniform/T_adaptive at matching scene/GPU count. Above 1 favors adaptive.
+Quality improvement = adaptive minus uniform for PSNR/SSIM; uniform minus adaptive for LPIPS.
+GPU-hours = time in hours × GPUs; not actual NERSC billing.
+Loss curves show raw traces and a trailing 10-observation moving average. GS logged value is L1, not total DSSIM objective; NeRF MSE is leader rank's sampled loss, not global or held-out MSE.
+Final metrics use JSON means. Intermediate evaluations may use fewer views than final; open markers denote differing counts.
+Single run per configuration: no fabricated confidence intervals, no significance claims.
+Inspect diagnostics.txt for missing runs, config differences and view mismatches before making claims.
