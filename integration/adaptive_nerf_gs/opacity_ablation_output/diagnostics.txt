@@ -1,0 +1,7 @@
+v2_bicycle_adaptive_30k_4gpu: wall time unavailable
+v2_garden_adaptive_30k_4gpu: wall time unavailable
+Fixed-view curves use intersection of camera IDs across all shared checkpoints and both variants, avoiding the final full-set change.
+Final paired metrics use common views at 30k; check same_view_set and n_paired_views before interpreting.
+Positive improvement favors no reset (LPIPS sign reversed). One run per configuration; no significance claims.
+Training time is elapsed_s; wall time is shell real, not Slurm allocation time. Missing timing stays blank.
+Config comparison cannot verify identical code revisions or hardware. A 15k dip disappearing supports the reset hypothesis but does not prove final quality improves.
