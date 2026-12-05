@@ -27,4 +27,5 @@ wandb/
 datasets/
 
 # plots and figures pdfs
-*.pdf
+# Generated analysis PDFs
+integration/adaptive_nerf_gs/analysis_output/**/*.pdf
