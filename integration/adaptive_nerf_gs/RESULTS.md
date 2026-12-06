@@ -35,7 +35,39 @@ Experiments use NERSC Perlmutter A100 GPUs, Mip-NeRF 360 scenes (Bicycle, Garden
 | Kitchen | 56.63 | 45.99 | 20.69 | 2.74× | 68.4% |
 | Room | 56.27 | 45.80 | 21.00 | 2.68× | 67.0% |
 
-Four GPUs reduce elapsed training time by about 62–64%, but increase aggregate GPU-hours compared with one GPU. Scaling is sublinear: GS remains on one GPU and communication/synchronization and unequal branch workloads may limit speedup. These are plausible bottlenecks, not separately profiled costs. No time-averaged GPU utilization data was supplied for this report.
+Four GPUs reduce elapsed training time by about 62–64%, but increase aggregate GPU-hours compared with one GPU. Scaling is sublinear: GS remains on one GPU and communication/synchronization and unequal branch workloads may limit speedup. These are plausible bottlenecks, not separately profiled costs.
+
+### GPU utilization and memory
+
+Six completed 5M-capacity Bicycle experiments were monitored using `nvidia-smi` approximately every five seconds. The four-GPU jobs expose four device indices; the GS-only job exposes one. Statistics below include the entire recorded monitoring window (startup, optimization, evaluation and checkpointing), not only training iterations. Utilization is the arithmetic mean of regularly spaced GPU activity samples, not SM occupancy, FLOP efficiency or parallel efficiency. Memory peaks are observed sampled maxima.
+
+![GPU resource comparison](figures/gpu_resource_comparison.png)
+
+| Run | GPUs | Samples/GPU | Mean GPU activity | Highest device memory (GiB) | Mean combined GPU power (W) |
+|---|---:|---:|---:|---:|---:|
+| Adaptive 1e-4 | 4 | 596 | 91.6% | 8.95 | 686.4 |
+| Adaptive 5e-5 | 4 | 585 | 92.2% | 8.95 | 715.6 |
+| Adaptive 2.5e-5 | 4 | 582 | 93.2% | 8.95 | 698.7 |
+| Uniform 30k | 4 | 582 | 93.1% | 8.95 | 698.3 |
+| GS only 30k | 1 | 451 | 89.4% | 7.85 | 233.4 |
+| Adaptive 50k | 4 | 949 | 93.9% | 8.95 | 719.6 |
+
+![Adaptive 50k utilization timeline](figures/gpu_50k_timeline.png)
+
+The upper panel shows a trailing 12-sample (~1 minute) rolling mean; the lower panel shows sampled memory without smoothing. Device numbers are the `nvidia-smi` indices, not independently verified rank identities.
+
+| Adaptive 50k device | Mean GPU activity | Peak sampled memory (GiB) | Mean power (W) |
+|---|---:|---:|---:|
+| GPU 0 | 92.0% | 8.95 | 214.7 |
+| GPU 1 | 94.0% | 4.02 | 181.2 |
+| GPU 2 | 94.2% | 3.65 | 162.0 |
+| GPU 3 | 95.6% | 3.58 | 161.6 |
+
+All four-GPU runs show high average sampled activity (about 92–94% across devices). GPU 0 consistently has the largest memory footprint (~8.95 GiB, 11.2% of the 80 GiB available). This is consistent with the expected GS/NeRF workload asymmetry, but the telemetry alone does not establish device-to-rank mapping or isolate communication overhead. High activity does not imply linear speedup: synchronization, unequal work, memory access and kernel efficiency can still limit throughput. The GS-only run averages 89.4% activity on one GPU.
+
+The original Garden four-GPU Slurm accounting record (job 62528951) reported `gres/gpuutil=396` and `gres/gpumem=14846M`. The normalized utilization counter (396/4 = 99%) is a high-water accounting statistic, not a sustained utilization average, and is not mixed with the sampled means. No time-series telemetry was supplied for the original cross-scene scaling runs or the 5M adaptive 30k baseline.
+
+**Presentation takeaway:** the monitored four-GPU V2 optimization runs maintained high sampled GPU activity while using a modest fraction of device memory. This supports effective device engagement, but does not establish that communication or load imbalance is absent.
 
 ## 3. Reconstruction across scenes
 
@@ -151,7 +183,7 @@ The smoke test and intermediate validation completed on one GPU. The latter used
 ## Suggested presentation sequence
 
 1. Motivation and V2 parallel architecture.
-2. Scalability figure and cross-scene quality table.
+2. Scalability figure, GPU resource comparison and cross-scene quality table.
 3. Opacity reset qualitative comparison (strong visual finding).
 4. Density sweep and training-cost tradeoff.
 5. NeRF assistance comparison and unused growth-budget explanation; mention gradient and adaptive sweeps briefly.
@@ -159,4 +191,4 @@ The smoke test and intermediate validation completed on one GPU. The latter used
 
 ## Data notes
 
-Current supplied sources: `optimization_summary.csv`, `fixed_view_curves.csv`, `evaluation_curves(1).csv`, `training_curves(1).csv` and supplied figures. Earlier project exports `run_summary.csv` and `summary.csv` support the scalability and teammate cross-scene tables. Density counts/times and growth totals are from the previously supplied terminal logs. The earlier run summary lacks the final Garden uniform 2-GPU NeRF evaluation; it is not used here. No full-scale V3 results or time-averaged GPU telemetry are included. All findings are descriptive, not statistical significance claims.
+Current supplied sources: `optimization_summary.csv`, `fixed_view_curves.csv`, `evaluation_curves(1).csv`, `training_curves(1).csv` and supplied figures. Earlier project exports `run_summary.csv` and `summary.csv` support the scalability and teammate cross-scene tables. Density counts/times and growth totals are from the previously supplied terminal logs. The earlier run summary lacks the final Garden uniform 2-GPU NeRF evaluation; it is not used here. A previously supplied Slurm accounting sample (Garden, job 62528951) supports the GPU utilization subsection. The supplied `ngs_gpu_stats.zip` provides six V2 Bicycle monitoring traces and Slurm accounting; derived summaries are included under `data/`. No full-scale V3 results or original cross-scene time-series telemetry are included. All findings are descriptive, not statistical significance claims.

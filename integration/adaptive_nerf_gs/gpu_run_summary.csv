@@ -1,0 +1,7 @@
+run,gpus,samples_per_gpu,monitor_minutes,mean_util_pct,peak_device_memory_GiB,mean_total_power_W
+Adaptive 1e-4,4,596,49.5977,91.6028,8.9541,686.3663
+Adaptive 5e-5,4,585,48.6800,92.2389,8.9541,715.5639
+Adaptive 2.5e-5,4,582,48.4291,93.1997,8.9541,698.6836
+Uniform 30k,4,582,48.4328,93.0954,8.9541,698.2663
+GS only 30k,1,451,37.7557,89.3902,7.8506,233.3654
+Adaptive 50k,4,949,79.0448,93.9457,8.9541,719.5626
