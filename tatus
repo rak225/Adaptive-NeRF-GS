@@ -1,0 +1,251 @@
+ integration/adaptive_nerf_gs/results/logs/bicycle_noreset_4gpu_62650312.log | 366 [32m++++++++++++++++++++++++++++++++++++[m
+ integration/adaptive_nerf_gs/results/logs/garden_noreset_4gpu_62650313.log  | 366 [32m++++++++++++++++++++++++++++++++++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/config.json                |  47 [32m+++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/geometry.json  |  68 [32m+++++++[m
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/test_000_gt.png        | Bin [31m0[m -> [32m2054135[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/test_000_overlay.png   | Bin [31m0[m -> [32m2129516[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/test_012_gt.png        | Bin [31m0[m -> [32m1901120[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/test_012_overlay.png   | Bin [31m0[m -> [32m1971949[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/test_024_gt.png        | Bin [31m0[m -> [32m1906908[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/test_024_overlay.png   | Bin [31m0[m -> [32m1965112[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/train_000_gt.png       | Bin [31m0[m -> [32m1749746[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/train_000_overlay.png  | Bin [31m0[m -> [32m1800808[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/train_084_gt.png       | Bin [31m0[m -> [32m1790110[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/train_084_overlay.png  | Bin [31m0[m -> [32m1845148[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/train_168_gt.png       | Bin [31m0[m -> [32m1937230[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/diagnostics/train_168_overlay.png  | Bin [31m0[m -> [32m1988956[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/000.png      | Bin [31m0[m -> [32m1138490[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/000_gt.png   | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/008.png      | Bin [31m0[m -> [32m1118432[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/008_gt.png   | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/016.png      | Bin [31m0[m -> [32m1141646[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/016_gt.png   | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/024.png      | Bin [31m0[m -> [32m1259422[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/024_gt.png   | Bin [31m0[m -> [32m1906908[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/gs/metrics.json |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/000.png    | Bin [31m0[m -> [32m1318331[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/000_gt.png | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/008.png    | Bin [31m0[m -> [32m1198343[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/008_gt.png | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/016.png    | Bin [31m0[m -> [32m1276134[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/016_gt.png | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/024.png    | Bin [31m0[m -> [32m1289894[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/024_gt.png | Bin [31m0[m -> [32m1906908[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/eval_10000/nerf/metrics.json       |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/000.png      | Bin [31m0[m -> [32m1201444[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/000_gt.png   | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/008.png      | Bin [31m0[m -> [32m1183654[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/008_gt.png   | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/016.png      | Bin [31m0[m -> [32m1194048[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/016_gt.png   | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/024.png      | Bin [31m0[m -> [32m1305772[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/024_gt.png   | Bin [31m0[m -> [32m1906908[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/gs/metrics.json |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/000.png    | Bin [31m0[m -> [32m1303361[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/000_gt.png | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/008.png    | Bin [31m0[m -> [32m1169690[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/008_gt.png | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/016.png    | Bin [31m0[m -> [32m1253218[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/016_gt.png | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/024.png    | Bin [31m0[m -> [32m1263957[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/024_gt.png | Bin [31m0[m -> [32m1906908[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/eval_15000/nerf/metrics.json       |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/000.png      | Bin [31m0[m -> [32m1245745[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/000_gt.png   | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/008.png      | Bin [31m0[m -> [32m1221349[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/008_gt.png   | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/016.png      | Bin [31m0[m -> [32m1223087[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/016_gt.png   | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/024.png      | Bin [31m0[m -> [32m1322632[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/024_gt.png   | Bin [31m0[m -> [32m1906908[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/gs/metrics.json |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/000.png    | Bin [31m0[m -> [32m1287219[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/000_gt.png | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/008.png    | Bin [31m0[m -> [32m1157264[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/008_gt.png | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/016.png    | Bin [31m0[m -> [32m1226644[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/016_gt.png | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/024.png    | Bin [31m0[m -> [32m1245151[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/024_gt.png | Bin [31m0[m -> [32m1906908[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/eval_20000/nerf/metrics.json       |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/000.png      | Bin [31m0[m -> [32m1273568[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/000_gt.png   | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/008.png      | Bin [31m0[m -> [32m1248408[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/008_gt.png   | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/016.png      | Bin [31m0[m -> [32m1235111[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/016_gt.png   | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/024.png      | Bin [31m0[m -> [32m1341005[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/024_gt.png   | Bin [31m0[m -> [32m1906908[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/gs/metrics.json |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/000.png    | Bin [31m0[m -> [32m1289588[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/000_gt.png | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/008.png    | Bin [31m0[m -> [32m1155600[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/008_gt.png | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/016.png    | Bin [31m0[m -> [32m1220961[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/016_gt.png | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/024.png    | Bin [31m0[m -> [32m1239059[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/024_gt.png | Bin [31m0[m -> [32m1906908[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/eval_25000/nerf/metrics.json       |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/000.png      | Bin [31m0[m -> [32m1282681[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/000_gt.png   | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/001.png      | Bin [31m0[m -> [32m1451953[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/001_gt.png   | Bin [31m0[m -> [32m2127395[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/002.png      | Bin [31m0[m -> [32m1371294[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/002_gt.png   | Bin [31m0[m -> [32m2096581[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/003.png      | Bin [31m0[m -> [32m1294713[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/003_gt.png   | Bin [31m0[m -> [32m1967394[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/gs/metrics.json | 159 [32m++++++++++++++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/000.png    | Bin [31m0[m -> [32m1282395[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/000_gt.png | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/001.png    | Bin [31m0[m -> [32m1414702[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/001_gt.png | Bin [31m0[m -> [32m2127395[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/002.png    | Bin [31m0[m -> [32m1291156[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/002_gt.png | Bin [31m0[m -> [32m2096581[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/003.png    | Bin [31m0[m -> [32m1330559[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/003_gt.png | Bin [31m0[m -> [32m1967394[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/eval_30000/nerf/metrics.json       | 159 [32m++++++++++++++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/000.png       | Bin [31m0[m -> [32m993452[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/000_gt.png    | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/008.png       | Bin [31m0[m -> [32m971280[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/008_gt.png    | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/016.png       | Bin [31m0[m -> [32m1018906[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/016_gt.png    | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/024.png       | Bin [31m0[m -> [32m1123627[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/024_gt.png    | Bin [31m0[m -> [32m1906908[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/gs/metrics.json  |  33 [32m++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/000.png     | Bin [31m0[m -> [32m1268224[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/000_gt.png  | Bin [31m0[m -> [32m2054135[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/008.png     | Bin [31m0[m -> [32m1198160[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/008_gt.png  | Bin [31m0[m -> [32m1912033[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/016.png     | Bin [31m0[m -> [32m1296210[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/016_gt.png  | Bin [31m0[m -> [32m1779211[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/024.png     | Bin [31m0[m -> [32m1281017[m bytes
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/024_gt.png  | Bin [31m0[m -> [32m1906908[m bytes
+ .../v2_bicycle_adaptive_noreset_30k_4gpu/eval_5000/nerf/metrics.json        |  33 [32m++++[m
+ .../adaptive_nerf_gs/results/v2_bicycle_adaptive_noreset_30k_4gpu/train.csv | 302 [32m+++++++++++++++++++++++++++++[m
+ .../results/v2_bicycle_adaptive_noreset_30k_4gpu/training.log               | 322 [32m+++++++++++++++++++++++++++++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/config.json                 |  47 [32m+++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/diagnostics/geometry.json   |  68 [32m+++++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/diagnostics/test_000_gt.png | Bin [31m0[m -> [32m2317569[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/test_000_overlay.png    | Bin [31m0[m -> [32m2436144[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/diagnostics/test_011_gt.png | Bin [31m0[m -> [32m2159441[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/test_011_overlay.png    | Bin [31m0[m -> [32m2288616[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/diagnostics/test_023_gt.png | Bin [31m0[m -> [32m2232955[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/test_023_overlay.png    | Bin [31m0[m -> [32m2354642[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/train_000_gt.png        | Bin [31m0[m -> [32m2333270[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/train_000_overlay.png   | Bin [31m0[m -> [32m2449628[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/train_080_gt.png        | Bin [31m0[m -> [32m2181613[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/train_080_overlay.png   | Bin [31m0[m -> [32m2316075[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/train_160_gt.png        | Bin [31m0[m -> [32m2272709[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/diagnostics/train_160_overlay.png   | Bin [31m0[m -> [32m2387902[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/000.png       | Bin [31m0[m -> [32m1709793[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/000_gt.png    | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/007.png       | Bin [31m0[m -> [32m1642601[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/007_gt.png    | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/015.png       | Bin [31m0[m -> [32m1663101[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/015_gt.png    | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/023.png       | Bin [31m0[m -> [32m1783628[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/023_gt.png    | Bin [31m0[m -> [32m2232955[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/gs/metrics.json  |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/000.png     | Bin [31m0[m -> [32m1515051[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/000_gt.png  | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/007.png     | Bin [31m0[m -> [32m1404738[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/007_gt.png  | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/015.png     | Bin [31m0[m -> [32m1401758[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/015_gt.png  | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/023.png     | Bin [31m0[m -> [32m1505741[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/023_gt.png  | Bin [31m0[m -> [32m2232955[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/eval_10000/nerf/metrics.json        |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/000.png       | Bin [31m0[m -> [32m1781972[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/000_gt.png    | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/007.png       | Bin [31m0[m -> [32m1688553[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/007_gt.png    | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/015.png       | Bin [31m0[m -> [32m1709839[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/015_gt.png    | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/023.png       | Bin [31m0[m -> [32m1838247[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/023_gt.png    | Bin [31m0[m -> [32m2232955[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/gs/metrics.json  |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/000.png     | Bin [31m0[m -> [32m1531413[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/000_gt.png  | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/007.png     | Bin [31m0[m -> [32m1412312[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/007_gt.png  | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/015.png     | Bin [31m0[m -> [32m1401436[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/015_gt.png  | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/023.png     | Bin [31m0[m -> [32m1512981[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/023_gt.png  | Bin [31m0[m -> [32m2232955[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/eval_15000/nerf/metrics.json        |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/000.png       | Bin [31m0[m -> [32m1819979[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/000_gt.png    | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/007.png       | Bin [31m0[m -> [32m1713696[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/007_gt.png    | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/015.png       | Bin [31m0[m -> [32m1734017[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/015_gt.png    | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/023.png       | Bin [31m0[m -> [32m1861392[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/023_gt.png    | Bin [31m0[m -> [32m2232955[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/gs/metrics.json  |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/000.png     | Bin [31m0[m -> [32m1554492[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/000_gt.png  | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/007.png     | Bin [31m0[m -> [32m1423462[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/007_gt.png  | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/015.png     | Bin [31m0[m -> [32m1405939[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/015_gt.png  | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/023.png     | Bin [31m0[m -> [32m1537755[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/023_gt.png  | Bin [31m0[m -> [32m2232955[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/eval_20000/nerf/metrics.json        |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/000.png       | Bin [31m0[m -> [32m1844137[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/000_gt.png    | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/007.png       | Bin [31m0[m -> [32m1733741[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/007_gt.png    | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/015.png       | Bin [31m0[m -> [32m1750393[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/015_gt.png    | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/023.png       | Bin [31m0[m -> [32m1872689[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/023_gt.png    | Bin [31m0[m -> [32m2232955[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/gs/metrics.json  |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/000.png     | Bin [31m0[m -> [32m1551313[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/000_gt.png  | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/007.png     | Bin [31m0[m -> [32m1416919[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/007_gt.png  | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/015.png     | Bin [31m0[m -> [32m1396412[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/015_gt.png  | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/023.png     | Bin [31m0[m -> [32m1530787[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/023_gt.png  | Bin [31m0[m -> [32m2232955[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/eval_25000/nerf/metrics.json        |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/000.png       | Bin [31m0[m -> [32m1864303[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/000_gt.png    | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/001.png       | Bin [31m0[m -> [32m1735983[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/001_gt.png    | Bin [31m0[m -> [32m2240310[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/002.png       | Bin [31m0[m -> [32m1696980[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/002_gt.png    | Bin [31m0[m -> [32m2122065[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/003.png       | Bin [31m0[m -> [32m1771210[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/003_gt.png    | Bin [31m0[m -> [32m2204615[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/gs/metrics.json  | 153 [32m+++++++++++++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/000.png     | Bin [31m0[m -> [32m1563078[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/000_gt.png  | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/001.png     | Bin [31m0[m -> [32m1538366[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/001_gt.png  | Bin [31m0[m -> [32m2240310[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/002.png     | Bin [31m0[m -> [32m1497161[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/002_gt.png  | Bin [31m0[m -> [32m2122065[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/003.png     | Bin [31m0[m -> [32m1444634[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/003_gt.png  | Bin [31m0[m -> [32m2204615[m bytes
+ .../v2_garden_adaptive_noreset_30k_4gpu/eval_30000/nerf/metrics.json        | 153 [32m+++++++++++++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/000.png        | Bin [31m0[m -> [32m1591932[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/000_gt.png     | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/007.png        | Bin [31m0[m -> [32m1534444[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/007_gt.png     | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/015.png        | Bin [31m0[m -> [32m1556672[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/015_gt.png     | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/023.png        | Bin [31m0[m -> [32m1698534[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/023_gt.png     | Bin [31m0[m -> [32m2232955[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/gs/metrics.json   |  33 [32m++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/000.png      | Bin [31m0[m -> [32m1472929[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/000_gt.png   | Bin [31m0[m -> [32m2317569[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/007.png      | Bin [31m0[m -> [32m1383209[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/007_gt.png   | Bin [31m0[m -> [32m2099240[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/015.png      | Bin [31m0[m -> [32m1394497[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/015_gt.png   | Bin [31m0[m -> [32m2241926[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/023.png      | Bin [31m0[m -> [32m1469730[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/023_gt.png   | Bin [31m0[m -> [32m2232955[m bytes
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/eval_5000/nerf/metrics.json |  33 [32m++++[m
+ .../adaptive_nerf_gs/results/v2_garden_adaptive_noreset_30k_4gpu/train.csv  | 302 [32m+++++++++++++++++++++++++++++[m
+ .../results/v2_garden_adaptive_noreset_30k_4gpu/training.log                | 322 [32m+++++++++++++++++++++++++++++++[m
+ 250 files changed, 3494 insertions(+)
