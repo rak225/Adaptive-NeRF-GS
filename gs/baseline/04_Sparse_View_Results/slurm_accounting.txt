@@ -1,0 +1,5 @@
+JobID                      Start    Elapsed                                                                        AllocTRES      State 
+------------ ------------------- ---------- -------------------------------------------------------------------------------- ---------- 
+63023059     2026-12-11T08:49:52   00:30:26     billing=32,cpu=32,energy=916153,gres/gpu:a100=1,gres/gpu=1,mem=57472M,node=1    TIMEOUT 
+63024363     2026-12-11T09:23:58   02:11:53 billing=128,cpu=128,energy=4537944,gres/gpu:a100=4,gres/gpu=4,mem=487802M,node=1  COMPLETED 
+63029150     2026-12-11T11:47:57   00:59:50 billing=128,cpu=128,energy=2154453,gres/gpu:a100=4,gres/gpu=4,mem=229802M,node=1  COMPLETED 

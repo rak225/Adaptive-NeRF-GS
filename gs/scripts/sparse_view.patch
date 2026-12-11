@@ -1,0 +1,56 @@
+diff --git a/scene/dataset_readers.py b/scene/dataset_readers.py
+index 493d98d..19a9882 100644
+--- a/scene/dataset_readers.py
++++ b/scene/dataset_readers.py
+@@ -202,6 +202,51 @@ def readColmapSceneInfo(path, images, depths, eval, train_test_exp, llffhold=8):
+ 
+     nerf_normalization = getNerfppNorm(train_cam_infos)
+ 
++    # Sparse-view experiment: preserve the original test split,
++    # COLMAP point cloud, and scene normalization.
++    train_fraction = float(os.environ.get("GS_TRAIN_FRACTION", "1.0"))
++    subset_seed = int(os.environ.get("GS_SUBSET_SEED", "42"))
++
++    if not 0 < train_fraction <= 1:
++        raise ValueError("GS_TRAIN_FRACTION must be in (0, 1]")
++
++    if train_fraction < 1.0:
++        if not eval or train_test_exp:
++            raise ValueError("Sparse-view experiments require a separate test split")
++
++        import random
++
++        full_count = len(train_cam_infos)
++        subset_count = max(1, int(full_count * train_fraction + 0.5))
++
++        indices = list(range(full_count))
++        random.Random(subset_seed).shuffle(indices)
++        selected = sorted(indices[:subset_count])
++
++        train_cam_infos = [train_cam_infos[i] for i in selected]
++
++        print(f"[SPARSE] Training fraction: {train_fraction}")
++        print(f"[SPARSE] Subset seed: {subset_seed}")
++        print(f"[SPARSE] Training views: {subset_count}/{full_count}")
++        print(f"[SPARSE] Test views: {len(test_cam_infos)}")
++
++        manifest = os.environ.get("GS_SUBSET_MANIFEST")
++        if manifest:
++            with open(manifest, "w") as f:
++                json.dump({
++                    "fraction": train_fraction,
++                    "seed": subset_seed,
++                    "full_training_count": full_count,
++                    "selected_training_count": subset_count,
++                    "test_count": len(test_cam_infos),
++                    "training_images": [
++                        c.image_name for c in train_cam_infos
++                    ],
++                    "test_images": [
++                        c.image_name for c in test_cam_infos
++                    ]
++                }, f, indent=2)
++
+     ply_path = os.path.join(path, "sparse/0/points3D.ply")
+     bin_path = os.path.join(path, "sparse/0/points3D.bin")
+     txt_path = os.path.join(path, "sparse/0/points3D.txt")

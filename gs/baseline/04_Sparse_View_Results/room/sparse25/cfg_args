@@ -1,0 +1,1 @@
+Namespace(sh_degree=3, source_path='/pscratch/sd/s/srig8258/adaptive-nerf-gs/datasets/room', model_path='/pscratch/sd/s/srig8258/adaptive-nerf-gs/outputs/room_30000_sparse25', images='images_4', depths='', resolution=1, white_background=False, train_test_exp=False, data_device='cpu', eval=True)

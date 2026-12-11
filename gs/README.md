@@ -214,3 +214,22 @@ are excluded from GitHub due to their storage requirements.
 
 Kerbl et al., *3D Gaussian Splatting for Real-Time
 Radiance Field Rendering*, ACM Transactions on Graphics, 2023.
+
+## Sparse-View Experiments
+
+Completed 12 additional standalone 3DGS experiments using
+50%, 25%, and 10% of available training views across all
+four Mip-NeRF 360 scenes.
+
+Combined with the original full-view baselines, this provides
+16 configurations trained for 30,000 iterations each.
+
+- [Sparse-view methodology and results](baseline/04_Sparse_View_Results/README.md)
+- [Consolidated results CSV](baseline/04_Sparse_View_Results/summary.csv)
+- [Comparison figures](baseline/04_Sparse_View_Results/figures)
+- [Dataset loader modification](scripts/sparse_view.patch)
+- [Sparse-view training script](scripts/train_sparse.slurm)
+
+Total standalone 3DGS project usage through completion of
+the sparse-view experiments: approximately 22.12 allocated
+GPU-hours.

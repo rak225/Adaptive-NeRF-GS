@@ -1,0 +1,23 @@
+	Command being timed: "/pscratch/sd/s/srig8258/adaptive-nerf-gs/envs/gs310/bin/python -u train.py --disable_viewer -s /pscratch/sd/s/srig8258/adaptive-nerf-gs/datasets/garden -m /pscratch/sd/s/srig8258/adaptive-nerf-gs/outputs/garden_30000_sparse25 -i images_4 --resolution 1 --eval --iterations 30000 --test_iterations 30000 --save_iterations 30000 --data_device cpu"
+	User time (seconds): 1246.89
+	System time (seconds): 33.95
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 22:35.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12208332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 341
+	Minor (reclaiming a frame) page faults: 2871171
+	Voluntary context switches: 95636
+	Involuntary context switches: 140005
+	Swaps: 0
+	File system inputs: 336792
+	File system outputs: 1493248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
